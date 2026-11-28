@@ -1,0 +1,44 @@
+{
+  "name": "smoke",
+  "size": 96,
+  "sigmas": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "validation_seeds": {
+    "start": 1000,
+    "count": 2
+  },
+  "test_seeds": {
+    "start": 2000,
+    "count": 3
+  },
+  "lam_grid": [
+    0.03,
+    0.06,
+    0.1,
+    0.15,
+    0.25
+  ],
+  "c_grid": [
+    0.5,
+    0.75,
+    1.0,
+    1.4,
+    2.0
+  ],
+  "tau": 0.125,
+  "max_iter": 500,
+  "tol": 0.0001,
+  "timing_repeats": 1,
+  "stress": {
+    "sigma": 0.05,
+    "period": 1,
+    "amplitude": 0.1,
+    "seeds": {
+      "start": 3000,
+      "count": 2
+    }
+  }
+}
