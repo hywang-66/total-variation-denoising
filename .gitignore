@@ -1,0 +1,19 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Smoke-run outputs are regenerated in seconds; results/final/ is submitted
+results/smoke/
+
+# Do not publish copyrighted papers or course PDFs
+papers/
+*.paper.pdf
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+# Tested with Python 3.14.6 on Windows 11.
+# Also worked with Python 3.10, numpy 2.2.6 and matplotlib 3.10.9 on Ubuntu.
+# pytest is optional. You can run the checks with: python tests/test_tv.py
+numpy==2.4.6
+matplotlib==3.11.0
