@@ -1,0 +1,75 @@
+{
+  "config": {
+    "name": "final",
+    "size": 96,
+    "sigmas": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "validation_seeds": {
+      "start": 1000,
+      "count": 10
+    },
+    "test_seeds": {
+      "start": 2000,
+      "count": 30
+    },
+    "lam_grid": [
+      0.02,
+      0.0257,
+      0.033,
+      0.0423,
+      0.0543,
+      0.0697,
+      0.0894,
+      0.1148,
+      0.1474,
+      0.1891,
+      0.2428,
+      0.3116,
+      0.4
+    ],
+    "c_grid": [
+      0.4,
+      0.466,
+      0.5429,
+      0.6325,
+      0.7368,
+      0.8584,
+      1.0,
+      1.165,
+      1.3572,
+      1.5811,
+      1.842,
+      2.1459,
+      2.5
+    ],
+    "tau": 0.125,
+    "max_iter": 500,
+    "tol": 0.0001,
+    "timing_repeats": 3,
+    "stress": {
+      "sigma": 0.05,
+      "period": 1,
+      "amplitude": 0.1,
+      "seeds": {
+        "start": 3000,
+        "count": 20
+      }
+    }
+  },
+  "chosen": {
+    "lam_fixed": 0.1474,
+    "c": 1.0
+  },
+  "environment": {
+    "python": "3.14.6",
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.0",
+    "os": "Windows-11-10.0.26200-SP0",
+    "processor": "AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+    "machine": "AMD64"
+  },
+  "total_runtime_s": 67.6
+}

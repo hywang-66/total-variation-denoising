@@ -1,0 +1,13 @@
+setting,comparison,n_images,mean_psnr_reference,mean_psnr_method,mean_diff_db,ci95_low,ci95_high,wins,median_runtime_baseline_ms,median_runtime_method_ms,mean_iterations_baseline,mean_iterations_method
+sigma=0.05,adaptive - baseline,30,34.008,38.738,4.73,4.599,4.861,30,37.43,21.18,156.0,87.1
+sigma=0.05,ablation - baseline,30,34.008,35.482,1.474,1.441,1.508,30,37.43,31.2,156.0,132.7
+sigma=0.05,oracle - baseline,30,34.008,38.74,4.733,4.6,4.866,30,37.43,19.94,156.0,85.9
+sigma=0.1,adaptive - baseline,30,32.821,33.568,0.747,0.686,0.808,30,36.45,29.78,163.8,134.7
+sigma=0.1,ablation - baseline,30,32.821,33.482,0.662,0.623,0.7,30,36.45,32.23,163.8,144.7
+sigma=0.1,oracle - baseline,30,32.821,33.556,0.735,0.67,0.801,30,36.45,29.8,163.8,132.6
+sigma=0.2,adaptive - baseline,30,27.022,28.751,1.729,1.645,1.813,30,36.46,49.56,151.2,207.9
+sigma=0.2,ablation - baseline,30,27.022,24.591,-2.431,-2.497,-2.365,0,36.46,27.55,151.2,114.3
+sigma=0.2,oracle - baseline,30,27.022,28.725,1.703,1.623,1.784,30,36.46,49.75,151.2,204.6
+stress sigma=0.05 (psnr),adaptive - baseline,20,25.508,25.957,0.45,0.421,0.478,20,,,,
+stress sigma=0.05 (psnr),adaptive - oracle,20,26.3,25.957,-0.343,-0.353,-0.333,0,,,,
+stress sigma=0.05 (texture_psnr),adaptive - baseline,20,19.814,20.082,0.268,0.23,0.306,20,,,,
